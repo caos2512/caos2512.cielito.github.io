@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Para Jimena 💖</title>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <div id="hearts-container"></div>
+
+    <div id="intro">
+      <h1 class="typewriter intro-text"></h1>
+    </div>
+
+    <section>
+      <h1 class="typewriter" data-text="Para ti, Jimena 💖"></h1>
+      <p
+        class="typewriter"
+        data-text="Desde el 28/12/25 mi mundo es más bonito..."
+      ></p>
+      <p id="contador"></p>
+
+      <div
+        style="
+          display: flex;
+          gap: 10px;
+          flex-wrap: wrap;
+          justify-content: center;
+        "
+      >
+        <button onclick="irSiguiente(this)">Descúbrelo 💌</button>
+        <button id="musicBtn">🎵 Música</button>
+      </div>
+
+      <audio id="bgMusic" loop>
+        <source src="cancion.mpeg" type="audio/mpeg" />
+      </audio>
+    </section>
+
+    <section>
+      <h2 class="typewriter" data-text="Nuestra historia 💕"></h2>
+      <p
+        class="typewriter"
+        data-text="Desde que llegaste a mi vida todo cambió. Me haces sonreír incluso en los días difíciles y contigo aprendí que el amor puede ser dulce, divertido y eterno."
+      ></p>
+      <button onclick="irSiguiente(this)">Sigue leyendo mi amor 💕</button>
+    </section>
+
+    <section>
+      <h2 class="typewriter" data-text="Una carta para ti 💌"></h2>
+      <p
+        class="typewriter"
+        data-text="Jimena... Desde que llegaste a mi vida todo se volvió más especial. No solo eres mi novia, eres mi mejor momento del día, mi sonrisa inesperada y mi pensamiento constante. Ti amuuuuu 💖"
+      ></p>
+      <button onclick="irSiguiente(this)">Hay algo más para ti 💗</button>
+    </section>
+
+    <section>
+      <h2 class="typewriter" data-text="Razones por las que te amo 💗"></h2>
+      <p
+        class="typewriter"
+        data-text="Porque tu sonrisa ilumina mis días 💖"
+      ></p>
+      <p
+        class="typewriter"
+        data-text="Porque eres romántica y divertida 😂💕"
+      ></p>
+      <p
+        class="typewriter"
+        data-text="Porque contigo puedo ser yo mismo ✨"
+      ></p>
+      <p class="typewriter" data-text="Porque dices Ti amuuuuu 🥺💖"></p>
+      <button onclick="irSiguiente(this)">Y ahora lo importante 💘</button>
+    </section>
+
+    <section>
+      <h2 class="typewriter" data-text="Jimena..."></h2>
+      <h1 class="typewriter" data-text="¿Quieres ser mi San Valentín? 💖"></h1>
+
+      <div class="buttons">
+        <button class="yes">Sí 💖</button>
+        <button class="no">No 😢</button>
+      </div>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
